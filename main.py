@@ -1,4 +1,4 @@
-"""Late-to-work excuse entry, first draft after team review.
+"""Late-to-work excuse entry, revised after team review.
 
 A tiny domestic negotiation instead of traffic or oversleeping: the
 key protesting inside the lock is specific, visual, and one line.
