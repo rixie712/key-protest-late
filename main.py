@@ -13,7 +13,7 @@ LINE = (
 
 
 def main() -> None:
-    # Revised guard: one line inside the 160-character gate.
+    # Guard after re-reading the rules: one line inside the gate.
     assert "\n" not in LINE and len(LINE) <= 160, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
